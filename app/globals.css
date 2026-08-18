@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #f3ebe0;
+  --color-linen: #fbf6ee;
+  --color-parchment: #e8dcc8;
+  --color-forest: #1a2e22;
+  --color-forest-deep: #0f1c14;
+  --color-moss: #2c4a38;
+  --color-gold: #9a7439;
+  --color-gold-soft: #c9a66b;
+  --color-rose: #9d6d6a;
+  --color-rose-dust: #d4b8b4;
+  --color-muted: #4f5f53;
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-figtree);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-forest);
+  font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: #d4b8b4;
+  color: #0f1c14;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), ui-serif, Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--color-forest);
+  color: var(--color-cream);
+  padding: 0.85rem 1.4rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-moss);
+}
+
+.btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in oklab, var(--color-forest) 20%, transparent);
+  color: var(--color-forest);
+  padding: 0.85rem 1.4rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-gold);
+  background: var(--color-parchment);
+}
+
+.btn-ghost:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+.field-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-forest);
+}
+
+.field-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in oklab, var(--color-forest) 18%, transparent);
+  background: var(--color-linen);
+  color: var(--color-forest);
+  padding: 0.75rem 0.9rem;
+  font-size: 1rem;
+}
+
+.field-input:focus {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold-soft),
+    transparent
+  );
+}
