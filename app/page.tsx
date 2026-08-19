@@ -33,9 +33,15 @@ const featured = ["imperial-earl-grey", "ali-shan-mist", "rose-evening"]
 export default function HomePage() {
   return (
     <>
-      <section className="dusk-sky relative overflow-hidden">
-        <DuskLandscape />
-        <div className="relative z-10 mx-auto max-w-6xl px-5 pb-16 pt-12 md:px-8 md:pb-20 md:pt-16">
+      <section className="relative min-h-[78vh] overflow-hidden md:min-h-[88vh]">
+        <img
+          src="/brand/hero-desert-road.png"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover object-[center_60%]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/35 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-ink/20" />
+        <div className="relative z-10 mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-end px-5 pb-16 pt-24 md:min-h-[88vh] md:px-8 md:pb-24">
           <p className="kicker">The Travelling Tea Party</p>
           <h1 className="mt-5 max-w-4xl font-display text-[3.1rem] leading-[0.92] text-cream md:text-[6rem]">
             The road is the cellar.
@@ -54,9 +60,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="tent-band relative overflow-hidden">
-        <TentOrnaments />
-        <div className="relative z-10 mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:px-8 md:py-24">
+      <section className="relative overflow-hidden">
+        <img
+          src="/brand/band-night-tent.png"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/55 to-ink/25" />
+        <div className="relative z-10 mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-2 md:px-8 md:py-28">
           <div>
             <p className="kicker">After dark</p>
             <h2 className="mt-3 font-display text-4xl text-cream md:text-5xl">
@@ -148,70 +159,3 @@ export default function HomePage() {
   );
 }
 
-function DuskLandscape() {
-  return (
-    <svg
-      className="pointer-events-none absolute inset-0 h-full w-full"
-      viewBox="0 0 1440 720"
-      preserveAspectRatio="xMidYMax slice"
-      aria-hidden
-    >
-      <g fill="#f3e6d0" opacity="0.7">
-        <circle cx="120" cy="70" r="1.1" />
-        <circle cx="210" cy="40" r="0.8" />
-        <circle cx="340" cy="90" r="1" />
-        <circle cx="480" cy="36" r="0.7" />
-        <circle cx="620" cy="64" r="1.1" />
-        <circle cx="760" cy="28" r="0.8" />
-        <circle cx="890" cy="80" r="1" />
-        <circle cx="1020" cy="44" r="0.7" />
-        <circle cx="1160" cy="72" r="1.1" />
-        <circle cx="1280" cy="32" r="0.8" />
-        <circle cx="180" cy="120" r="0.6" />
-        <circle cx="980" cy="110" r="0.6" />
-        <circle cx="540" cy="110" r="0.5" />
-      </g>
-      <ellipse cx="720" cy="560" rx="520" ry="70" fill="#e09a5a" opacity="0.28" />
-      <path d="M0 470 C 180 430 280 500 430 455 C 590 408 700 500 860 450 C 1040 392 1180 470 1440 420 L 1440 720 L 0 720 Z" fill="#3a2218" />
-      <path d="M0 520 C 220 480 360 560 540 515 C 720 468 860 560 1040 510 C 1200 470 1320 530 1440 500 L 1440 720 L 0 720 Z" fill="#241510" />
-      <path d="M0 580 C 260 550 480 610 720 575 C 980 538 1180 600 1440 570 L 1440 720 L 0 720 Z" fill="#160e0c" />
-      <g transform="translate(1040 508) scale(0.9)" fill="#0b0709" opacity="0.88">
-        <circle cx="16" cy="36" r="7" />
-        <circle cx="46" cy="36" r="7" />
-        <path d="M6 34 h56 v-10 h-8 l-7-11 h-24 l-8 11 h-9 z" />
-        <rect x="18" y="16" width="10" height="8" opacity="0.7" />
-      </g>
-      <ellipse cx="1072" cy="548" rx="34" ry="5" fill="#d4926a" opacity="0.18" />
-    </svg>
-  );
-}
-
-function TentOrnaments() {
-  return (
-    <svg
-      className="pointer-events-none absolute inset-0 h-full w-full"
-      viewBox="0 0 1440 420"
-      preserveAspectRatio="xMidYMid slice"
-      aria-hidden
-    >
-      <g fill="#f3e6d0" opacity="0.35">
-        <circle cx="160" cy="36" r="1" />
-        <circle cx="300" cy="22" r="0.7" />
-        <circle cx="700" cy="28" r="0.8" />
-        <circle cx="1100" cy="20" r="1" />
-        <circle cx="1280" cy="40" r="0.7" />
-      </g>
-      <g transform="translate(36 48)" fill="none" stroke="#c5a059" strokeWidth="1.4" opacity="0.55">
-        <path d="M18 8 h10 v8 H18 Z" />
-        <path d="M14 16 h18 v28 H14 Z" />
-        <path d="M18 28 h10" />
-        <circle cx="23" cy="36" r="2.4" fill="#e6b86a" stroke="none" />
-      </g>
-      <g transform="translate(1368 52)" fill="none" stroke="#c5a059" strokeWidth="1.3" opacity="0.45">
-        <path d="M10 8 q8 -10 16 0 v34 q-8 8 -16 0 z" />
-        <path d="M18 8 v34" />
-        <path d="M10 44 h16" />
-      </g>
-    </svg>
-  );
-}
