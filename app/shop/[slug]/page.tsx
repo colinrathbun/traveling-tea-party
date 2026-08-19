@@ -38,7 +38,7 @@ export default async function TeaPage({
     <article>
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-2 md:px-8 md:py-16">
         <div>
-          <div className={`relative flex min-h-72 items-end rounded-2xl px-6 py-6 ${typeWash(tea.type)}`}>
+          <div className={`relative flex min-h-72 items-end px-6 py-6 ${typeWash(tea.type)}`}>
             <div>
               <p className="text-[0.72rem] font-semibold uppercase tracking-[0.2em] opacity-80">
                 {tea.type}
@@ -47,7 +47,7 @@ export default async function TeaPage({
             </div>
           </div>
           <p className="mt-6 text-lg leading-relaxed text-muted">{tea.story}</p>
-          <p className="mt-4 text-sm text-forest">
+          <p className="mt-4 text-sm text-cream">
             <span className="font-semibold">Origin. </span>
             {tea.origin}
           </p>
@@ -55,14 +55,14 @@ export default async function TeaPage({
             {tea.tastingNotes.map((note) => (
               <span
                 key={note}
-                className="rounded-full border border-forest/15 bg-linen px-3 py-1 text-sm text-forest"
+                className="border border-gold/30 bg-plum px-3 py-1 text-sm text-cream"
               >
                 {note}
               </span>
             ))}
           </div>
           <p className="mt-6 text-sm leading-relaxed text-muted">
-            <span className="font-semibold text-forest">How to steep. </span>
+            <span className="font-semibold text-cream">How to steep. </span>
             {tea.steep}
           </p>
         </div>
@@ -77,9 +77,9 @@ export default async function TeaPage({
       </div>
 
       {related.length ? (
-        <section className="border-t border-forest/10 bg-parchment/30">
+        <section className="border-t border-gold/20 bg-ink-deep">
           <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
-            <h2 className="font-display text-3xl text-forest">Also in {tea.type}</h2>
+            <h2 className="font-display text-3xl text-cream">Also in {tea.type}</h2>
             <div className="mt-6 grid gap-5 md:grid-cols-3">
               {related.map((item) => (
                 <TeaCard key={item.slug} tea={item} />

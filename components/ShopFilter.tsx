@@ -57,10 +57,10 @@ function FilterChip({
     <button
       type="button"
       onClick={onClick}
-      className={`rounded-full px-4 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.16em] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${
+      className={`px-4 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.16em] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${
         active
-          ? "bg-forest text-cream"
-          : "border border-forest/15 bg-linen text-forest hover:border-gold"
+          ? "bg-wine text-cream border border-gold"
+          : "border border-gold/30 bg-ink text-cream hover:border-gold"
       }`}
       aria-pressed={active}
     >

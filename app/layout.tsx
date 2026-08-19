@@ -21,18 +21,18 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://travelingteaparty.c
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "The Traveling Tea Party",
-    template: "%s · The Traveling Tea Party",
+    default: "The Travelling Tea Party",
+    template: "%s · The Travelling Tea Party",
   },
   description:
-    "A proper tea party that comes to you. Live tastings, loose tea for home and hosts, and hospitality programs for hotels and restaurants.",
+    "We arrive with the leaves. You keep the evening. Live tastings, loose tea for the cupboard, and hospitality programs for hotels and restaurants.",
   openGraph: {
-    title: "The Traveling Tea Party",
+    title: "The Travelling Tea Party",
     description:
-      "Colin Rathbun brings linen, brass, garden roses, and serious tea to homes, gardens, offices, and hotels.",
+      "Colin Rathbun brings a traveling cupboard of strange and gentle teas to homes, tents, offices, and hotels.",
     type: "website",
     locale: "en_US",
-    siteName: "The Traveling Tea Party",
+    siteName: "The Travelling Tea Party",
   },
 };
 
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${fraunces.variable} ${figtree.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-cream font-sans text-forest">
+      <body className="flex min-h-full flex-col bg-ink font-sans text-cream">
         <Providers>
           <Header />
           <main id="content" className="flex-1">

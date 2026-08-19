@@ -13,29 +13,29 @@ export function CartDrawer() {
     <div className="fixed inset-0 z-50">
       <button
         type="button"
-        className="absolute inset-0 bg-forest-deep/40"
+        className="absolute inset-0 bg-ink-deep/70"
         aria-label="Close basket"
         onClick={() => setOpen(false)}
       />
       <aside
-        className="absolute right-0 top-0 flex h-full w-full max-w-md flex-col bg-linen shadow-2xl"
+        className="absolute right-0 top-0 flex h-full w-full max-w-md flex-col border-l border-gold/25 bg-plum shadow-2xl"
         role="dialog"
         aria-modal="true"
         aria-labelledby="basket-title"
       >
-        <div className="flex items-center justify-between border-b border-forest/10 px-5 py-5">
+        <div className="flex items-center justify-between border-b border-gold/20 px-5 py-5">
           <div>
             <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-gold">
               The shop
             </p>
-            <h2 id="basket-title" className="font-display text-3xl text-forest">
+            <h2 id="basket-title" className="font-display text-3xl text-cream">
               Basket
             </h2>
           </div>
           <button
             type="button"
             onClick={() => setOpen(false)}
-            className="rounded-full border border-forest/15 px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="border border-gold/40 px-3 py-1.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
           >
             Close
           </button>
@@ -52,10 +52,10 @@ export function CartDrawer() {
               {lines.map((line) => (
                 <li
                   key={line.key}
-                  className="flex items-start justify-between gap-4 border-b border-forest/10 pb-4"
+                  className="flex items-start justify-between gap-4 border-b border-gold/20 pb-4"
                 >
                   <div>
-                    <p className="font-display text-xl text-forest">{line.name}</p>
+                    <p className="font-display text-xl text-cream">{line.name}</p>
                     <p className="text-sm text-muted">{line.sizeLabel}</p>
                     <div className="mt-2 flex items-center gap-2">
                       <label className="sr-only" htmlFor={`qty-${line.key}`}>
@@ -70,18 +70,18 @@ export function CartDrawer() {
                         onChange={(event) =>
                           setQuantity(line.key, Number(event.target.value))
                         }
-                        className="w-16 rounded-md border border-forest/15 bg-cream px-2 py-1 text-sm text-forest"
+                        className="w-16 border border-gold/30 bg-ink px-2 py-1 text-sm text-cream"
                       />
                       <button
                         type="button"
                         onClick={() => remove(line.key)}
-                        className="text-xs uppercase tracking-[0.14em] text-rose hover:text-forest"
+                        className="text-xs uppercase tracking-[0.14em] text-apricot hover:text-cream"
                       >
                         Remove
                       </button>
                     </div>
                   </div>
-                  <p className="tabular-nums text-forest">
+                  <p className="tabular-nums text-cream">
                     {formatPrice(line.price * line.quantity)}
                   </p>
                 </li>
@@ -90,12 +90,12 @@ export function CartDrawer() {
           )}
         </div>
 
-        <div className="border-t border-forest/10 px-5 py-5">
+        <div className="border-t border-gold/20 px-5 py-5">
           <div className="mb-4 flex items-end justify-between">
             <p className="text-sm uppercase tracking-[0.16em] text-muted">
               {count} {count === 1 ? "item" : "items"}
             </p>
-            <p className="font-display text-3xl text-forest">
+            <p className="font-display text-3xl text-cream">
               {formatPrice(subtotal)}
             </p>
           </div>

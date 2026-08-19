@@ -1,4 +1,4 @@
-# The Traveling Tea Party
+# The Travelling Tea Party
 
 A production-ready Next.js site for Colin Rathbun's tea business. One brand, three doors, one table.
 
@@ -30,7 +30,7 @@ Next.js App Router, TypeScript, Tailwind CSS 4, Bun. No CMS, no Stripe.
 
 ## Brand notes
 
-Display font: Fraunces. Body font: Figtree. Cream, forest, antique gold, dusty rose.
+Display font: Fraunces. Body font: Figtree. Dusk ink, brass gold, pomegranate wine, apricot dust, cream. Brand spelling: Travelling (two Ls).
 
 ## Run locally
 Install dependencies then start the Next.js dev server.

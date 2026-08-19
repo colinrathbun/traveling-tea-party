@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { BrandLogo } from "@/components/BrandLogo";
 import { useCart } from "@/lib/cart";
 
 const doors = [
@@ -38,24 +39,19 @@ export function Header() {
   }, [menuOpen]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-forest/10 bg-linen/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-gold/25 bg-ink-deep/95 backdrop-blur-md">
       <a
         href="#content"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-forest focus:px-3 focus:py-2 focus:text-cream"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-wine focus:px-3 focus:py-2 focus:text-cream"
       >
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 md:px-8">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 md:px-8">
         <Link
           href="/"
           className="group min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
         >
-          <p className="font-display text-[1.35rem] leading-none text-forest md:text-[1.55rem]">
-            The Traveling Tea Party
-          </p>
-          <p className="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-gold">
-            Tea, brought to the table
-          </p>
+          <BrandLogo variant="gold" />
         </Link>
 
         <nav
@@ -66,24 +62,24 @@ export function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className={`text-[0.78rem] font-semibold uppercase tracking-[0.18em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold ${
+              className={`text-[0.72rem] font-semibold uppercase tracking-[0.2em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold ${
                 isActive(pathname, item.href)
-                  ? "text-forest"
-                  : "text-muted hover:text-forest"
+                  ? "text-cream"
+                  : "text-cream/70 hover:text-cream"
               }`}
             >
               {item.label}
             </Link>
           ))}
-          <span className="h-4 w-px bg-forest/15" aria-hidden />
+          <span className="h-4 w-px bg-gold/30" aria-hidden />
           {extra.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={`text-[0.78rem] font-medium uppercase tracking-[0.16em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold ${
+              className={`text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold ${
                 isActive(pathname, item.href)
-                  ? "text-forest"
-                  : "text-muted hover:text-forest"
+                  ? "text-cream"
+                  : "text-cream/65 hover:text-cream"
               }`}
             >
               {item.label}
@@ -95,7 +91,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="inline-flex items-center gap-2 rounded-full border border-forest/15 bg-cream px-3 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-forest transition-colors hover:border-gold hover:bg-parchment focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="inline-flex items-center gap-2 border border-gold/40 bg-ink px-3 py-2 text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-cream transition-colors hover:border-gold hover:bg-plum focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             aria-label={`Open basket, ${count} ${count === 1 ? "item" : "items"}`}
           >
             <BasketIcon />
@@ -103,7 +99,7 @@ export function Header() {
           </button>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-forest/15 text-forest lg:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            className="inline-flex h-10 w-10 items-center justify-center border border-gold/40 text-cream lg:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((value) => !value)}
@@ -117,29 +113,27 @@ export function Header() {
       {menuOpen ? (
         <div
           id="mobile-nav"
-          className="border-t border-forest/10 bg-linen px-5 py-6 lg:hidden"
+          className="border-t border-gold/20 bg-ink px-5 py-6 lg:hidden"
         >
-          <p className="mb-4 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-gold">
-            The three doors
-          </p>
+          <p className="kicker mb-4">The three doors</p>
           <nav aria-label="Mobile" className="grid gap-2">
             {doors.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded-xl px-3 py-3 font-display text-2xl text-forest ${
-                  isActive(pathname, item.href) ? "bg-parchment" : ""
+                className={`px-3 py-3 font-display text-2xl text-cream ${
+                  isActive(pathname, item.href) ? "bg-plum" : ""
                 }`}
               >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-2 grid gap-1 border-t border-forest/10 pt-3">
+            <div className="mt-2 grid gap-1 border-t border-gold/20 pt-3">
               {extra.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="px-3 py-2 text-sm uppercase tracking-[0.16em] text-muted"
+                  className="px-3 py-2 text-sm uppercase tracking-[0.16em] text-cream/70"
                 >
                   {item.label}
                 </Link>

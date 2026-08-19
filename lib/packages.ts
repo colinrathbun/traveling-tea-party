@@ -25,7 +25,7 @@ export const partyPackages: PartyPackage[] = [
       "Full table setting for each guest",
       "Two teas chosen with you in advance",
       "Savory and sweet course, or we work with your cook",
-      "Linen, brass, porcelain, and flowers in season",
+      "Brass, porcelain, lantern light, and the teas for the night",
     ],
   },
   {

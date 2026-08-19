@@ -41,16 +41,16 @@ export default function HospitalityPage() {
           {programs.map((item) => (
             <article
               key={item.title}
-              className="rounded-2xl border border-forest/10 bg-linen p-6"
+              className="lantern-card p-6"
             >
-              <h2 className="font-display text-3xl text-forest">{item.title}</h2>
+              <h2 className="font-display text-3xl text-cream">{item.title}</h2>
               <p className="mt-3 text-muted">{item.body}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="bg-moss text-cream">
+      <section className="bg-wine-deep text-cream">
         <div className="mx-auto max-w-3xl px-5 py-14 md:px-8">
           <h2 className="font-display text-4xl">Why this works</h2>
           <p className="mt-4 leading-relaxed text-cream/80">
@@ -64,10 +64,8 @@ export default function HospitalityPage() {
 
       <section className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:px-8">
         <div>
-          <p className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-gold">
-            For F&B and GMs
-          </p>
-          <h2 className="mt-2 font-display text-4xl text-forest">Start a program</h2>
+          <p className="kicker">For F&B and GMs</p>
+          <h2 className="mt-2 font-display text-4xl text-cream">Start a program</h2>
           <p className="mt-4 max-w-md text-muted">
             Tell us the property, the rooms that matter, and whether you want
             trays, a list, training, or all three. A tasting can be arranged on site.

@@ -6,7 +6,7 @@ import { PageHero } from "@/components/PageHero";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Write to book a traveling tea party, ask about the shop, or start a hospitality program.",
+    "Write to book a travelling tea party, ask about the shop, or start a hospitality program.",
 };
 
 export default function ContactPage() {
@@ -19,8 +19,8 @@ export default function ContactPage() {
       />
       <section className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-2 md:px-8">
         <div className="space-y-6">
-          <div className="rounded-2xl border border-forest/10 bg-linen p-6">
-            <h2 className="font-display text-2xl text-forest">Book a party</h2>
+          <div className="lantern-card p-6">
+            <h2 className="font-display text-2xl text-cream">Book a party</h2>
             <p className="mt-2 text-muted">
               Dates, guest counts, and the shape of the room live on the parties
               page. Start there if you already know you want a table.
@@ -29,8 +29,8 @@ export default function ContactPage() {
               Party inquiry
             </Link>
           </div>
-          <div className="rounded-2xl border border-forest/10 bg-linen p-6">
-            <h2 className="font-display text-2xl text-forest">Hotels & restaurants</h2>
+          <div className="lantern-card p-6">
+            <h2 className="font-display text-2xl text-cream">Hotels & restaurants</h2>
             <p className="mt-2 text-muted">
               Programs are scoped with F&B and general managers. The hospitality
               form asks the useful questions first.

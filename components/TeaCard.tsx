@@ -6,7 +6,7 @@ export function TeaCard({ tea }: { tea: Tea }) {
   return (
     <Link
       href={`/shop/${tea.slug}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-forest/10 bg-linen transition-shadow hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+      className="lantern-card group flex flex-col overflow-hidden transition-colors hover:border-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
     >
       <div className={`relative flex h-44 items-end px-5 py-4 ${typeWash(tea.type)}`}>
         <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] opacity-80">
@@ -23,13 +23,13 @@ export function TeaCard({ tea }: { tea: Tea }) {
         />
       </div>
       <div className="flex flex-1 flex-col px-5 py-5">
-        <h3 className="font-display text-2xl leading-tight text-forest group-hover:text-moss">
+        <h3 className="font-display text-2xl leading-tight text-cream group-hover:text-gold-soft">
           {tea.name}
         </h3>
         <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted">
           {tea.story}
         </p>
-        <p className="mt-auto pt-5 text-sm text-forest">
+        <p className="mt-auto pt-5 text-sm text-cream">
           From {formatPrice(from)}
           <span className="text-muted"> / {tea.sizes[0].label}</span>
         </p>

@@ -84,14 +84,14 @@ export function InquiryForm({
   if (done) {
     return (
       <div
-        className="rounded-2xl border border-gold/40 bg-parchment/70 px-6 py-8"
+        className="lantern-card border-gold/50 px-6 py-8"
         role="status"
         aria-live="polite"
       >
         <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-gold">
           Received
         </p>
-        <h3 className="mt-2 font-display text-3xl text-forest">{successTitle}</h3>
+        <h3 className="mt-2 font-display text-3xl text-cream">{successTitle}</h3>
         <p className="mt-3 max-w-prose text-muted">{successBody}</p>
       </div>
     );
@@ -152,7 +152,7 @@ export function InquiryForm({
       })}
 
       {error ? (
-        <p className="text-sm text-rose" role="alert">
+        <p className="text-sm text-apricot" role="alert">
           {error}
         </p>
       ) : null}

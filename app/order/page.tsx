@@ -10,17 +10,15 @@ export default function OrderPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
-      <p className="text-[0.72rem] font-semibold uppercase tracking-[0.22em] text-gold">
-        The shop
-      </p>
-      <h1 className="mt-2 font-display text-5xl text-forest">Request this order</h1>
+      <p className="kicker">The shop</p>
+      <h1 className="mt-2 font-display text-5xl text-cream">Request this order</h1>
       <p className="mt-4 max-w-xl text-muted">
         No card is taken on this site. Send the basket and your address. Colin
         confirms stock, shipping, and a total before anything is packed.
       </p>
 
       {lines.length === 0 ? (
-        <div className="mt-10 rounded-2xl border border-forest/10 bg-linen p-8">
+        <div className="lantern-card mt-10 p-8">
           <p className="text-muted">The basket is empty.</p>
           <Link href="/shop" className="btn-primary mt-5">
             Return to the shop
@@ -33,10 +31,10 @@ export default function OrderPage() {
               {lines.map((line) => (
                 <li
                   key={line.key}
-                  className="flex items-start justify-between gap-4 border-b border-forest/10 pb-4"
+                  className="flex items-start justify-between gap-4 border-b border-gold/20 pb-4"
                 >
                   <div>
-                    <p className="font-display text-2xl text-forest">{line.name}</p>
+                    <p className="font-display text-2xl text-cream">{line.name}</p>
                     <p className="text-sm text-muted">{line.sizeLabel}</p>
                     <div className="mt-2 flex items-center gap-3">
                       <label className="sr-only" htmlFor={`order-${line.key}`}>
@@ -56,7 +54,7 @@ export default function OrderPage() {
                       <button
                         type="button"
                         onClick={() => remove(line.key)}
-                        className="text-xs uppercase tracking-[0.14em] text-rose"
+                        className="text-xs uppercase tracking-[0.14em] text-apricot"
                       >
                         Remove
                       </button>
@@ -66,7 +64,7 @@ export default function OrderPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-6 font-display text-4xl text-forest">
+            <p className="mt-6 font-display text-4xl text-cream">
               {formatPrice(subtotal)}
               <span className="ml-3 text-base text-muted">
                 {count} {count === 1 ? "item" : "items"}

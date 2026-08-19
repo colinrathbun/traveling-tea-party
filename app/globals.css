@@ -1,34 +1,36 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-cream: #f3ebe0;
-  --color-linen: #fbf6ee;
-  --color-parchment: #e8dcc8;
-  --color-forest: #1a2e22;
-  --color-forest-deep: #0f1c14;
-  --color-moss: #2c4a38;
-  --color-gold: #9a7439;
-  --color-gold-soft: #c9a66b;
-  --color-rose: #9d6d6a;
-  --color-rose-dust: #d4b8b4;
-  --color-muted: #4f5f53;
+  --color-ink: #140c10;
+  --color-ink-deep: #0b0709;
+  --color-plum: #1c1016;
+  --color-wine: #6b1d28;
+  --color-wine-deep: #4a141c;
+  --color-gold: #c5a059;
+  --color-gold-soft: #d4b87a;
+  --color-cream: #f3e6d0;
+  --color-apricot: #d4926a;
+  --color-dust: #c4a07a;
+  --color-muted: #c9b49a;
+  --color-lantern: #e6b86a;
   --font-display: var(--font-fraunces);
   --font-sans: var(--font-figtree);
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--color-cream);
-  color: var(--color-forest);
+  background: var(--color-ink);
+  color: var(--color-cream);
   font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
 }
 
 ::selection {
-  background: #d4b8b4;
-  color: #0f1c14;
+  background: var(--color-wine);
+  color: var(--color-cream);
 }
 
 .font-display {
@@ -40,9 +42,10 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9999px;
-  background: var(--color-forest);
+  border-radius: 2px;
+  background: var(--color-wine);
   color: var(--color-cream);
+  border: 1px solid var(--color-gold);
   padding: 0.85rem 1.4rem;
   font-size: 0.74rem;
   font-weight: 600;
@@ -52,7 +55,7 @@ body {
 }
 
 .btn-primary:hover {
-  background: var(--color-moss);
+  background: var(--color-wine-deep);
 }
 
 .btn-primary:disabled {
@@ -69,9 +72,10 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9999px;
-  border: 1px solid color-mix(in oklab, var(--color-forest) 20%, transparent);
-  color: var(--color-forest);
+  border-radius: 2px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-cream);
+  background: transparent;
   padding: 0.85rem 1.4rem;
   font-size: 0.74rem;
   font-weight: 600;
@@ -80,8 +84,7 @@ body {
 }
 
 .btn-ghost:hover {
-  border-color: var(--color-gold);
-  background: var(--color-parchment);
+  background: color-mix(in oklab, var(--color-gold) 14%, transparent);
 }
 
 .btn-ghost:focus-visible {
@@ -94,15 +97,15 @@ body {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--color-forest);
+  color: var(--color-cream);
 }
 
 .field-input {
   width: 100%;
-  border-radius: 0.75rem;
-  border: 1px solid color-mix(in oklab, var(--color-forest) 18%, transparent);
-  background: var(--color-linen);
-  color: var(--color-forest);
+  border-radius: 2px;
+  border: 1px solid color-mix(in oklab, var(--color-gold) 35%, transparent);
+  background: var(--color-ink-deep);
+  color: var(--color-cream);
   padding: 0.75rem 0.9rem;
   font-size: 1rem;
 }
@@ -117,7 +120,61 @@ body {
   background: linear-gradient(
     90deg,
     transparent,
-    var(--color-gold-soft),
+    var(--color-gold),
     transparent
   );
+}
+
+.lantern-card {
+  background:
+    radial-gradient(120% 80% at 50% 0%, color-mix(in oklab, var(--color-gold) 12%, transparent), transparent 55%),
+    linear-gradient(180deg, #24151c 0%, #1a1014 100%);
+  border: 1px solid color-mix(in oklab, var(--color-gold) 38%, transparent);
+  box-shadow: 0 18px 40px color-mix(in oklab, #000 35%, transparent);
+}
+
+.door-card {
+  background: linear-gradient(180deg, #22141a 0%, #160e12 100%);
+  border: 1px solid var(--color-gold);
+  box-shadow:
+    inset 0 0 0 3px var(--color-ink),
+    inset 0 0 0 4px color-mix(in oklab, var(--color-gold) 45%, transparent);
+}
+
+.dusk-sky {
+  background:
+    radial-gradient(ellipse 90% 42% at 50% 100%, #e09a5a 0%, #c46a3a 18%, transparent 52%),
+    linear-gradient(180deg, #10080c 0%, #1a0e14 28%, #3a1a1c 58%, #8a3e2e 78%, #d4926a 100%);
+}
+
+.grain,
+.dusk-sky::after,
+.tent-band::after {
+  pointer-events: none;
+}
+
+.dusk-sky::after,
+.tent-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.22;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.tent-band {
+  background:
+    radial-gradient(circle at 18% 40%, color-mix(in oklab, var(--color-lantern) 22%, transparent), transparent 28%),
+    radial-gradient(circle at 78% 30%, color-mix(in oklab, var(--color-gold) 16%, transparent), transparent 24%),
+    linear-gradient(90deg, #2a1016 0%, transparent 18%, transparent 82%, #2a1016 100%),
+    linear-gradient(180deg, #12090d 0%, #1a0c12 40%, #2a1218 100%);
+}
+
+.kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-gold);
 }

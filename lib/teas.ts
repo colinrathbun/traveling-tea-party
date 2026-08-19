@@ -102,7 +102,7 @@ export const teas: Tea[] = [
     type: "green",
     origin: "Uji, Kyoto prefecture",
     story:
-      "Steam, sweet grass, a little marine snap. The garden tea. Pours a vivid jade that looks like it means it.",
+      "Steam, sweet grass, a little marine snap. A green with snap. Pours a vivid jade that looks like it means it.",
     tastingNotes: ["sweet grass", "sea air", "spinach"],
     steep: "90 seconds at 75°C. Second infusion a touch hotter.",
     sizes: [
@@ -144,7 +144,7 @@ export const teas: Tea[] = [
     type: "herbal",
     origin: "Nile delta, Egypt",
     story:
-      "Whole flower heads, apple-sweet and golden. The last pot of the night, when the linen is a little creased and no one is in a hurry.",
+      "Whole flower heads, apple-sweet and golden. The last pot of the night, when the lanterns are low and no one is in a hurry.",
     tastingNotes: ["apple", "honey", "hay"],
     steep: "5 minutes at a full boil. Cover the pot.",
     sizes: [
@@ -197,12 +197,12 @@ export function formatPrice(price: number) {
 export function typeWash(type: TeaType) {
   switch (type) {
     case "black":
-      return "bg-forest text-cream";
+      return "bg-wine text-cream";
     case "green":
-      return "bg-moss text-cream";
+      return "bg-apricot text-ink";
     case "oolong":
-      return "bg-gold text-forest-deep";
+      return "bg-gold text-ink";
     case "herbal":
-      return "bg-rose text-cream";
+      return "bg-wine-deep text-cream";
   }
 }

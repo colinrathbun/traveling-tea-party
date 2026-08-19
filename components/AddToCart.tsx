@@ -12,7 +12,7 @@ export function AddToCart({ tea }: { tea: Tea }) {
   const size = tea.sizes.find((item) => item.id === sizeId) ?? tea.sizes[0];
 
   return (
-    <div className="rounded-2xl border border-forest/10 bg-linen p-5">
+    <div className="lantern-card p-5">
       <fieldset>
         <legend className="field-label mb-3">Size</legend>
         <div className="grid gap-2 sm:grid-cols-2">
@@ -21,10 +21,10 @@ export function AddToCart({ tea }: { tea: Tea }) {
             return (
               <label
                 key={option.id}
-                className={`cursor-pointer rounded-xl border px-4 py-3 transition-colors ${
+                className={`cursor-pointer border px-4 py-3 transition-colors ${
                   selected
-                    ? "border-forest bg-parchment"
-                    : "border-forest/15 hover:border-gold"
+                    ? "border-gold bg-ink"
+                    : "border-gold/25 hover:border-gold"
                 }`}
               >
                 <input
@@ -35,7 +35,7 @@ export function AddToCart({ tea }: { tea: Tea }) {
                   onChange={() => setSizeId(option.id)}
                   className="sr-only"
                 />
-                <p className="font-display text-xl text-forest">{option.label}</p>
+                <p className="font-display text-xl text-cream">{option.label}</p>
                 <p className="text-sm text-muted">{formatPrice(option.price)}</p>
               </label>
             );
