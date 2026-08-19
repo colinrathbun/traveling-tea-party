@@ -1,6 +1,6 @@
 export function BrandLogo({
   variant = "gold",
-  className = "h-10 w-auto max-w-[200px] object-contain object-left md:h-12 md:max-w-[240px]",
+  className = "h-auto w-64 max-w-[70vw] object-contain object-left md:w-80 lg:w-96",
 }: {
   variant?: "gold" | "ink";
   className?: string;

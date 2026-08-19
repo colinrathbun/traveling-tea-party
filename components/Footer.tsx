@@ -15,7 +15,7 @@ export function Footer() {
           <div className="md:col-span-5">
             <BrandLogo
               variant="gold"
-              className="h-12 w-auto max-w-[260px] object-contain object-left"
+              className="h-auto w-72 object-contain object-left"
             />
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-cream/70">
               Colin Rathbun brings the cupboard to you. Homes, tents, offices,

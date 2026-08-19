@@ -35,7 +35,7 @@ export default function HomePage() {
     <>
       <section className="dusk-sky relative overflow-hidden">
         <DuskLandscape />
-        <div className="relative z-10 mx-auto max-w-6xl px-5 pb-24 pt-16 md:px-8 md:pb-32 md:pt-24">
+        <div className="relative z-10 mx-auto max-w-6xl px-5 pb-16 pt-12 md:px-8 md:pb-20 md:pt-16">
           <p className="kicker">The Travelling Tea Party</p>
           <h1 className="mt-5 max-w-4xl font-display text-[3.1rem] leading-[0.92] text-cream md:text-[6rem]">
             The road is the cellar.
@@ -201,20 +201,16 @@ function TentOrnaments() {
         <circle cx="1100" cy="20" r="1" />
         <circle cx="1280" cy="40" r="0.7" />
       </g>
-      <g transform="translate(160 150)" fill="none" stroke="#c5a059" strokeWidth="1.4">
+      <g transform="translate(36 48)" fill="none" stroke="#c5a059" strokeWidth="1.4" opacity="0.55">
         <path d="M18 8 h10 v8 H18 Z" />
         <path d="M14 16 h18 v28 H14 Z" />
         <path d="M18 28 h10" />
         <circle cx="23" cy="36" r="2.4" fill="#e6b86a" stroke="none" />
       </g>
-      <g transform="translate(1180 170)" fill="none" stroke="#c5a059" strokeWidth="1.3">
+      <g transform="translate(1368 52)" fill="none" stroke="#c5a059" strokeWidth="1.3" opacity="0.45">
         <path d="M10 8 q8 -10 16 0 v34 q-8 8 -16 0 z" />
         <path d="M18 8 v34" />
         <path d="M10 44 h16" />
-      </g>
-      <g transform="translate(1236 188)" fill="none" stroke="#c5a059" strokeWidth="1.3" opacity="0.8">
-        <path d="M8 10 q6 -8 12 0 v26 q-6 6 -12 0 z" />
-        <path d="M14 10 v26" />
       </g>
     </svg>
   );
